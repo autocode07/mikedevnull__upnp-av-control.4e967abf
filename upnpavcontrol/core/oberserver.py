@@ -59,6 +59,7 @@ class Observable(Generic[T]):
 
     @property
     def subscription_count(self):
+        """TODO: Implement this function"""
         return len(self._subscriptions)
 
     @property
