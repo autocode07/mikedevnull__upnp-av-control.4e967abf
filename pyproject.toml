@@ -27,7 +27,7 @@ uvicorn = "^0.17.4"
 colorlog = "^6.6.0"
 itsdangerous = "^2.0.1"
 PyYAML = "^6.0"
-aiofiles = {version = "^0.8.0", python = ">=3.7"}
+aiofiles = {version = "^23.2.1", python = ">=3.7"}
 typing-extensions = {version = "^4.0.1", python = "3.7"}
 
 [tool.poetry.dev-dependencies]
